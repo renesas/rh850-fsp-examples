@@ -1,0 +1,14 @@
+collapse/module.driver.timer_on_tsg3.1349645042=false
+collapse/module.driver.timer_on_tsg3.1453995401=false
+collapse/module.driver.uart_on_rlin3_uart.81416176=false
+collapse/module.middleware.motor_current_on_motor_current.397522655=false
+collapse/module.middleware.motor_current_on_motor_current.890157175=false
+collapse/module.middleware.motor_driver.1919573019=false
+collapse/module.middleware.motor_driver.377049541=false
+collapse/module.middleware.motor_hall.1523689329=true
+collapse/module.middleware.motor_hall.526011986=false
+collapse/module.middleware.motor_speed.1018657784=false
+collapse/module.middleware.motor_speed.788100167=false
+collapse/module.middleware.three_phase_output.tsg3.1596396546=false
+collapse/module.middleware.three_phase_output.tsg3.363544041=false
+eclipse.preferences.version=1

@@ -1,0 +1,10 @@
+collapse/module.driver.uart_on_rlin3_uart.83527207=false
+collapse/module.middleware.motor_120_control_on_motor_120_control_sensorless.475679630=false
+collapse/module.middleware.motor_120_degree.2130391465=false
+collapse/module.middleware.motor_120_driver.210298667=false
+collapse/module.middleware.motor_120_driver.motor_gtm_three_phase.372352203=false
+collapse/module.middleware.motor_120_driver.motor_gtm_three_phase.pattern_control.801532255=false
+collapse/module.middleware.motor_120_driver.motor_gtm_three_phase.tim_input.1911489374=false
+collapse/module.middleware.motor_120_driver.motor_gtm_three_phase.tom_output.1892872735=false
+collapse/module.middleware.motor_120_driver.three_phase_output.gtm.1806224744=false
+eclipse.preferences.version=1

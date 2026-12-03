@@ -1,0 +1,9 @@
+collapse/module.driver.timer_on_tsg3.1624591490=false
+collapse/module.driver.timer_on_tsg3.1790892284=false
+collapse/module.driver.uart_on_rlin3_uart.204070267=false
+collapse/module.middleware.stepper_motor_angle_on_motor_resolver.1392702006=false
+collapse/module.middleware.stepper_motor_current_on_stepper_motor_current.150187761=false
+collapse/module.middleware.stepper_motor_driver.945939025=false
+collapse/module.middleware.stepper_motor_open_loop.348443065=false
+collapse/module.middleware.stepper_three_phase_output.tsg3.179471963=false
+eclipse.preferences.version=1

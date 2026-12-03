@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="com.renesas.cdt.managedbuild.renesas.ccrh.release.configuration.1924370816">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.renesas.cdt.managedbuild.renesas.ccrh.release.configuration.1924370816" moduleId="org.eclipse.cdt.core.settings" name="Release">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.PE" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.renesas.cdt.managedbuild.renesas.core.RenesasCompilerAssemblerErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.renesas.cdt.managedbuild.core.buildRunnerErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="com.renesas.cdt.managedbuild.core.toolchainInfo">
+				<option id="toolchain.id" value="Renesas_CCRH"/>
+				<option id="toolchain.version" value="v2.08.00"/>
+				<option id="toolchain.enable" value="true"/>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactExtension="abs" artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.release" description="Release" id="com.renesas.cdt.managedbuild.renesas.ccrh.release.configuration.1924370816" name="Release" parent="com.renesas.cdt.managedbuild.renesas.ccrh.release.configuration">
+					<folderInfo id="com.renesas.cdt.managedbuild.renesas.ccrh.release.configuration.1924370816." name="/" resourcePath="">
+						<toolChain id="com.renesas.cdt.managedbuild.renesas.ccrh.release.toolChain.1786596852" name="Renesas CCRH Toolchain" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.release.toolChain">
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF;org.eclipse.cdt.core.PE" id="com.renesas.cdt.managedbuild.renesas.ccrh.base.targetPlatform.726525654" isAbstract="false" name="targetPlatform" osList="win32" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.targetPlatform"/>
+							<builder buildPath="${workspace_loc:/U2x_R_GTM_Common_Unity_App}/Release" id="com.renesas.cdt.managedbuild.renesas.ccrh.base.builder.508497126" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="builder" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.builder"/>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.common.1290406061" name="Common" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.common">
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.cpu.9085965" name="Type of CPU core (-Xcpu)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.cpu" value="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.cpu.g4mh" valueType="enumerated"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.XnoWarning.1004256228" name="Warning message number to suppress (-Xno_warning)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.XnoWarning" value="11183" valueType="string"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.compiler.1706994354" name="Compiler" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.compiler">
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.lang.1066601905" name="Language standard (-lang)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.lang" useByScannerDiscovery="false" value="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.lang.c99" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.D.917178557" name="Definition of preprocessor macros (-D)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.D" useByScannerDiscovery="false" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="_RENESAS_RH850_"/>
+									<listOptionValue builtIn="false" value="_RH850_CORE=G4MH_CPU0"/>
+									<listOptionValue builtIn="false" value="_RH850_ORDINAL=1"/>
+								</option>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.optimization.1639502508" name="Level of optimization (-O)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.optimization" useByScannerDiscovery="false" value="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.optimization.Onothing" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.I.1394187954" name="Folder to search include files (-I)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.I" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_gen}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;.&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg/bsp}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/api}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/instances}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/all}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/rh_core/RH850/Core/Include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx/rh850u2b10}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx}&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.userBefore.117968365" name="User-defined options (added before all specified options)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.userBefore" useByScannerDiscovery="false" valueType="stringList">
+									<listOptionValue builtIn="false" value="-Xfxu=off"/>
+								</option>
+								<inputType id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.C.inputType.2064474433" name="Compiler InputType" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.C.inputType"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.exe.release.assembler.1927325038" name="Assembler" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.exe.release.assembler">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.D.1251068603" name="Definition of assembler symbols (-D)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.D" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="_RENESAS_RH850_"/>
+									<listOptionValue builtIn="false" value="_RH850_CORE=G4MH_CPU0"/>
+									<listOptionValue builtIn="false" value="_RH850_ORDINAL=1"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.I.334126413" name="Folder to search include files (-I)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.I" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_gen}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;.&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg/bsp}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/api}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/instances}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/all}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/rh_core/RH850/Core/Include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx/rh850u2b10}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx}&quot;"/>
+								</option>
+								<inputType id="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.inputType.405674545" name="Assembler InputType" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.inputType"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.linker.1389840556" name="Linker" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.linker">
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.noMessageValue.1531387231" name="Message number (-nomessage=&lt;number&gt;)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.noMessageValue" value="1014,1018" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.userAfter.861262318" name="User-defined options (added after all specified options)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.userAfter" valueType="stringList"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.ENTry.956408684" name="Execution start address (-entry=&lt;value&gt;)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.ENTry" value="" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.rom.2009186219" name="Section to map from ROM to RAM (-rom)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.rom" valueType="stringList"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.show.symbol.30976548" name="Output symbol information (-show=symbol)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.show.symbol" value="true" valueType="boolean"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.linkerScript.2121401768" name="Linker script files (-linker_script)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.linkerScript" valueType="stringList">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/script}/ccrh/fsp.ld&quot;"/>
+								</option>
+								<inputType id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.inputType.223883454" name="Linker InputType" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.inputType"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.converter.1600068416" name="Converter" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.converter"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="rh850"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="rh850_gen"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="src"/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+			<storageModule moduleId="com.renesas.cdt.managedbuild.core.boardInfo"/>
+		</cconfiguration>
+		<cconfiguration id="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.configuration.1407048184">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.configuration.1407048184" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+				<externalSettings/>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.PE" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.renesas.cdt.managedbuild.renesas.core.RenesasCompilerAssemblerErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="com.renesas.cdt.managedbuild.core.buildRunnerErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="com.renesas.cdt.managedbuild.core.toolchainInfo">
+				<option id="toolchain.id" value="Renesas_CCRH"/>
+				<option id="toolchain.version" value="v2.08.00"/>
+				<option id="toolchain.enable" value="true"/>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactExtension="abs" artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" description="Debug on hardware" id="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.configuration.1407048184" name="Debug" parent="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.configuration">
+					<folderInfo id="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.configuration.1407048184." name="/" resourcePath="">
+						<toolChain id="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.toolChain.525199117" name="Renesas CCRH Toolchain" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.hardwaredebug.toolChain">
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF;org.eclipse.cdt.core.PE" id="com.renesas.cdt.managedbuild.renesas.ccrh.base.targetPlatform.1852042715" isAbstract="false" name="targetPlatform" osList="win32" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.targetPlatform"/>
+							<builder buildPath="${workspace_loc:/U2x_R_GTM_Common_Unity_App}/Debug" id="com.renesas.cdt.managedbuild.renesas.ccrh.base.builder.137981130" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="builder" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.builder"/>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.common.260654809" name="Common" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.common">
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.cpu.2087894160" name="Type of CPU core (-Xcpu)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.cpu" value="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.cpu.g4mh" valueType="enumerated"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.XnoWarning.1281580824" name="Warning message number to suppress (-Xno_warning)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.common.option.XnoWarning" value="11183" valueType="string"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.compiler.1586731468" name="Compiler" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.compiler">
+								<option defaultValue="true" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.g.1011534464" name="Output debugging information (-g)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.g" useByScannerDiscovery="false" valueType="boolean"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.lang.85242864" name="Language standard (-lang)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.lang" useByScannerDiscovery="false" value="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.lang.c99" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.D.1494090041" name="Definition of preprocessor macros (-D)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.D" useByScannerDiscovery="false" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="_RENESAS_RH850_"/>
+									<listOptionValue builtIn="false" value="_RH850_CORE=G4MH_CPU0"/>
+									<listOptionValue builtIn="false" value="_RH850_ORDINAL=1"/>
+								</option>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.optimization.362219647" name="Level of optimization (-O)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.optimization" useByScannerDiscovery="false" value="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.optimization.Onothing" valueType="enumerated"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.I.1477485168" name="Folder to search include files (-I)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.I" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_gen}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;.&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg/bsp}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/api}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/instances}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/all}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/rh_core/RH850/Core/Include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx/rh850u2b10}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx}&quot;"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.userBefore.1123140391" name="User-defined options (added before all specified options)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.option.userBefore" useByScannerDiscovery="false" valueType="stringList">
+									<listOptionValue builtIn="false" value="-Xfxu=off"/>
+								</option>
+								<inputType id="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.C.inputType.2080508784" name="Compiler InputType" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.compiler.C.inputType"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.exe.hardwaredebug.assembler.972831069" name="Assembler" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.exe.hardwaredebug.assembler">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.D.309740185" name="Definition of assembler symbols (-D)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.D" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="_RENESAS_RH850_"/>
+									<listOptionValue builtIn="false" value="_RH850_CORE=G4MH_CPU0"/>
+									<listOptionValue builtIn="false" value="_RH850_ORDINAL=1"/>
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.I.435451982" name="Folder to search include files (-I)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.option.I" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_gen}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;.&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg/bsp}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850_cfg/fsp_cfg}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/api}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/inc/instances}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/all}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/rh_core/RH850/Core/Include}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx/rh850u2b10}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/rh850/fsp/src/bsp/mcu/rh850u2bx}&quot;"/>
+								</option>
+								<inputType id="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.inputType.335334292" name="Assembler InputType" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.assembler.inputType"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.linker.1060237285" name="Linker" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.linker">
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.noMessageValue.235304442" name="Message number (-nomessage=&lt;number&gt;)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.noMessageValue" value="1014,1018" valueType="string"/>
+								<option defaultValue="true" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.debug.1444656865" name="Output the debug information (-debug/-nodebug)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.debug" valueType="boolean"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.userAfter.840879861" name="User-defined options (added after all specified options)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.userAfter" valueType="stringList"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.ENTry.2104561506" name="Execution start address (-entry=&lt;value&gt;)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.ENTry" value="" valueType="string"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="true" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.rom.1674727921" name="Section to map from ROM to RAM (-rom)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.rom" valueType="stringList"/>
+								<option id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.show.symbol.1007194751" name="Output symbol information (-show=symbol)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.show.symbol" value="true" valueType="boolean"/>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.linkerScript.488257731" name="Linker script files (-linker_script)" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.option.linkerScript" valueType="stringList">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/script}/ccrh/fsp.ld&quot;"/>
+								</option>
+								<inputType id="com.renesas.cdt.managedbuild.renesas.ccrh.linker.inputType.1770818901" name="Linker InputType" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.linker.inputType"/>
+							</tool>
+							<tool id="com.renesas.cdt.managedbuild.renesas.ccrh.base.converter.688723881" name="Converter" superClass="com.renesas.cdt.managedbuild.renesas.ccrh.base.converter"/>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="rh850"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="rh850_gen"/>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="src"/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+			<storageModule moduleId="com.renesas.cdt.managedbuild.core.boardInfo"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="U2x_R_GTM_Common_Unity_App.com.renesas.cdt.managedbuild.renesas.ccrh.projectType.296817913" name="Executable" projectType="com.renesas.cdt.managedbuild.renesas.ccrh.projectType"/>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="refreshScope" versionNumber="2">
+		<configuration configurationName="Release">
+			<resource resourceType="PROJECT" workspacePath="/gtm_ep"/>
+		</configuration>
+		<configuration configurationName="Debug">
+			<resource resourceType="PROJECT" workspacePath="/gtm_ep"/>
+		</configuration>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets"/>
+	<storageModule moduleId="org.eclipse.cdt.internal.ui.text.commentOwnerProjectMappings"/>
+</cproject>

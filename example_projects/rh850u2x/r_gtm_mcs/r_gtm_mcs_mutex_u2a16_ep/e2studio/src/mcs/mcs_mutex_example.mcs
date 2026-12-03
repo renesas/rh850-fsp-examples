@@ -1,0 +1,179 @@
+; ----------------------------------------------------------------------------------------------------------------------
+; 1) include architecture specific definitions for MCS memory
+; ----------------------------------------------------------------------------------------------------------------------
+.include "mcs24_4.inc"
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 2) define constants
+; ----------------------------------------------------------------------------------------------------------------------
+.define EN_L_MSK    $FFFFFE
+
+.define mtx_ofs_c   4       # bit offset for mutex bit field
+.define mtx_len_c   3       # number of mcs worker
+.define mtx_mask_c  (((2**mtx_len_c) - 1)*(2**mtx_ofs_c))
+
+.define MUTEX_VALUE_ADDR        0x14
+
+.define TRIG_MCS_IRQ            0x3
+.define TRIG_BIT_MCS_WORKER_4   (2**4)
+.define TRIG_BIT_MCS_WORKER_5   (2**5)
+.define TRIG_BIT_MCS_WORKER_6   (2**6)
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 3) initialize reset vectors of MCS channels
+; ----------------------------------------------------------------------------------------------------------------------
+.org 0x0
+jmp mcs_gatekeeper_init
+jmp mcs_worker1_init
+jmp mcs_worker2_init
+jmp mcs_worker3_init
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 4) allocate and initialize memory variables
+; ----------------------------------------------------------------------------------------------------------------------
+.org 0x10                                           # MCS RAM position for mutex_status variable
+mutex_status:   .var (2**mtx_ofs_c)                 # mutex status to inform which worker is assigned mutex
+
+.org MUTEX_VALUE_ADDR                               # MCS RAM position for mutex_value variable
+mutex_value:    .var 0xFF                           # mutex value
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 5) allocate stack frames (each task has 16 memory locations)
+; ----------------------------------------------------------------------------------------------------------------------
+.org 0x100
+mcs_gatekeeper:
+.org (mcs_gatekeeper+0x40)
+mcs_worker1:
+.org (mcs_worker1+0x40)
+mcs_worker2:
+.org (mcs_worker2+0x40)
+mcs_worker3:
+.org (mcs_worker3+0x40)
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 6) program entry
+; ----------------------------------------------------------------------------------------------------------------------
+
+;[R_GTM_MCS_MUTEX_EXAMPLE]
+
+mcs_gatekeeper_init:                                ; used by MCS channel 0
+    movl    R7, (mcs_gatekeeper-4)                  ; set stack pointer
+    movl    R0, 0
+    movl    R1, 0
+    movl    R2, 0
+    movl    R3, 0
+    mrd     R4, mutex_value                         ; load initialized mutex_value
+    movl    R5, 0
+    movl    R6, 0
+
+mcs_gatekeeper_sched_start:
+    movl    R1, (2**mtx_ofs_c)                      ; start mutex at offset bit
+
+mcs_gatekeeper_sched_check:
+    bt      R1, STRG                                ; test for mutex request from workers
+    jbs     STA, Z, mcs_gatekeeper_sched_shift
+    mov     R6, R1                                  ; prepare mask for a waiting operation
+    mwr     R1, mutex_status                        ; assign mutex for worker
+    wurmx   R2, STRG                                ; wait until mutex release
+    mwr     R2, mutex_status                        ; remove mutex from worker
+
+mcs_gatekeeper_sched_shift:
+    shl     R1, 1                                   ; try request from next worker
+    btl     R1, mtx_mask_c                          ; check if current worker out of mutex bit field
+    jbc     STA, Z, mcs_gatekeeper_sched_check
+    jmp     mcs_gatekeeper_sched_start
+
+mcs_gatekeeper_end:
+    andl    STA EN_L_MSK                            ; disable MCS channel 0 - should not be here
+
+
+mcs_worker1_init:                                   ; used by MCS channel 1 - start worker 1
+    movl    R7, (mcs_worker1-4)                     ; set stack pointer
+    movl    R0, 0
+    movl    R1, 0
+    movl    R2, 0
+    movl    R3, 0
+    movl    R4, 0x11                                ; mutex_value to update
+    movl    R5, 0
+    movl    R6, 0
+
+mcs_worker1_request:
+    movl    STRG, TRIG_BIT_MCS_WORKER_4             ; raise a mutex request to mcs_gatekeeper
+    nop                                             ; wait three instruction cycles before check mutex
+    nop
+    nop
+
+mcs_worker1_wait_locked_mutex:
+    mrd     R2, mutex_status                        ; retrieve mutex status
+    andl    R2, TRIG_BIT_MCS_WORKER_4
+    jbs     STA, Z, mcs_worker1_wait_locked_mutex
+    #### enter critical region
+    mwr     R4, mutex_value                         ; update mutex_value
+    movl    STA, TRIG_MCS_IRQ                       ; set bit IRQ to raise MCS_IRQ
+    #### exit critical region
+    movl    CTRG, TRIG_BIT_MCS_WORKER_4             ; clear trigger bit to free mutex
+
+mcs_worker1_end:
+    andl    STA EN_L_MSK                            ; disable MCS channel 1 - end worker 1
+
+
+mcs_worker2_init:                                   ; used by MCS channel 2 - start worker 2
+    movl    R7, (mcs_worker2-4)                     ; set stack pointer
+    movl    R0, 0
+    movl    R1, 0
+    movl    R2, 0
+    movl    R3, 0
+    movl    R4, 0x22                                ; mutex_value to update
+    movl    R5, 0
+    movl    R6, 0
+
+mcs_worker2_request:
+    movl    STRG, TRIG_BIT_MCS_WORKER_5             ; raise a mutex request to mcs_gatekeeper
+    nop                                             ; wait three instruction cycles before check mutex
+    nop
+    nop
+
+mcs_worker2_wait_locked_mutex:
+    mrd     R2, mutex_status                        ; retrieve mutex status
+    andl    R2, TRIG_BIT_MCS_WORKER_5
+    jbs     STA, Z, mcs_worker2_wait_locked_mutex
+    #### enter critical region
+    mwr     R4, mutex_value                         ; update mutex_value
+    movl    STA, TRIG_MCS_IRQ                       ; set bit IRQ to raise MCS_IRQ
+    #### exit critical region
+    movl    CTRG, TRIG_BIT_MCS_WORKER_5             ; clear trigger bit to free mutex
+
+mcs_worker2_end:
+    andl    STA EN_L_MSK                            ; disable MCS channel 2 - end worker 2
+
+
+mcs_worker3_init:                                   ; used by MCS channel 3 - start worker 3
+    movl    R7, (mcs_worker3-4)                     ; set stack pointer
+    movl    R0, 0
+    movl    R1, 0
+    movl    R2, 0
+    movl    R3, 0
+    movl    R4, 0x33                                ; mutex_value to update
+    movl    R5, 0
+    movl    R6, 0
+
+mcs_worker3_request:
+    movl    STRG, TRIG_BIT_MCS_WORKER_6             ; raise a mutex request to mcs_gatekeeper
+    nop                                             ; wait three instruction cycles before check mutex
+    nop
+    nop
+
+mcs_worker3_wait_locked_mutex:
+    mrd     R2, mutex_status                        ; retrieve mutex status
+    andl    R2, TRIG_BIT_MCS_WORKER_6
+    jbs     STA, Z, mcs_worker3_wait_locked_mutex
+    #### enter critical region
+    mwr     R4, mutex_value                         ; update mutex_value
+    movl    STA, TRIG_MCS_IRQ                       ; set bit IRQ to raise MCS_IRQ
+    #### exit critical region
+    movl    CTRG, TRIG_BIT_MCS_WORKER_6             ; clear trigger bit to free mutex
+
+mcs_worker3_end:
+    andl    STA EN_L_MSK                            ; disable MCS channel 3 - end worker 3
+
+;[R_GTM_MCS_MUTEX_EXAMPLE]

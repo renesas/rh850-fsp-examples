@@ -1,0 +1,83 @@
+; ----------------------------------------------------------------------------------------------------------------------
+; 1) include architecture specific definitions for MCS memory
+; ----------------------------------------------------------------------------------------------------------------------
+.include "mcs24_4.inc"
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 2) define constants
+; ----------------------------------------------------------------------------------------------------------------------
+.define EN_L_MSK                $FFFFFE
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 3) initialize reset vectors of MCS channels
+; ----------------------------------------------------------------------------------------------------------------------
+.org 0x0
+jmp task0_init
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 4) allocate and initialize memory variables
+; ----------------------------------------------------------------------------------------------------------------------
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 5) allocate stack frames (each task has 16 memory locations)
+; ----------------------------------------------------------------------------------------------------------------------
+.org 0x100
+task0_stack:
+.org (task0_stack+0x40)
+
+; ----------------------------------------------------------------------------------------------------------------------
+; 6) program entry
+; ----------------------------------------------------------------------------------------------------------------------
+
+;[R_GTM_MCS_ADCI_EXAMPLE]
+
+task0_init:                                 ; used by MCS channel 0
+    movl    R7, (task0_stack-4)             ; set stack pointer
+    movl    R0, 0                           ; store SR0 value of ATOM SOMP mode
+    movl    R1, 0                           ; store SR1 value of ATOM SOMP mode
+    movl    R2, 0
+    movl    R3, 0
+    movl    R4, 0
+    movl    R5, 0x1                         ; store the GTM_MCS_SHARE_INTERRUPT_0 bit
+    movl    R6, 0x1                         ; store the GTM_MCS_TRIGGER_BIT_0 bit
+
+TASK0_CHECK_START_TRIGGER:
+    wurm    R6, STRG, 0x1                   ; waiting for start trigger bit is set by CPU
+    movl    CTRG, 0x01                      ; clear start trigger bit
+
+TASK0_READ_ADCI:
+    brd     R0, ADC_CH0_DATA                ; get CARR value
+    brd     R1, ADC_CH1_DATA                ; get PWMUIP value
+
+TASK0_CALC_SR0:
+    movl    R2, 0x5
+    mulu    R0, R2
+    movl    R2, 0x2
+    divu    R0, R2
+    divu    R0, R2
+    addl    R0, $1                          ; SR0 = (CARR * 2.5)/2 + 1
+
+TASK0_CALC_SR1:
+    movl    R2, 0x5
+    mulu    R1, R2
+    movl    R2, 0x2
+    divu    R1, R2
+    addl    R1, $1
+    divu    R1, R2
+    mov     R3, R1
+    mov     R1, R0
+    sub     R1, R3                          ; SR1 = SR0 - ((PWMUIP * 2.5) + 1)/2
+
+TASK0_TRANSFER_DATA:
+    movl    ACB, 0x1                        ; set ARU control bit for ATOM SOMP SL with high
+    awr     R0, R1, $0                      ; trigger a write access ARU address MCS0_WRADDR0
+                                            ; R0 for ARU lower word, and R1 for ARU upper word
+
+TASK0_NOTIFY:
+    mov     MSINT, R5                       ; trigger share interrupt to notify CPU that EMU3S data is read and transferred to ATOM
+    jmp     TASK0_CHECK_START_TRIGGER       ; prepare for new update cycle
+
+TASK0_END:
+    andl    STA EN_L_MSK                    ; disable MCS channel 0 - should not be here
+
+;[R_GTM_MCS_ADCI_EXAMPLE]

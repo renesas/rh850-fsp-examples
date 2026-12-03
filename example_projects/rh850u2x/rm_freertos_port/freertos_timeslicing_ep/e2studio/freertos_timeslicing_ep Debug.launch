@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.renesas.cdt.launch.dsf.gdbremote.launchConfigurationType">
+    <booleanAttribute key=".setStepMode" value="false"/>
+    <stringAttribute key="com.renesas.cdt.core.additionalServerArgs" value=""/>
+    <intAttribute key="com.renesas.cdt.core.connectionTimeout" value="120"/>
+    <stringAttribute key="com.renesas.cdt.core.initCommands" value=""/>
+    <stringAttribute key="com.renesas.cdt.core.ipAddress" value="localhost"/>
+    <stringAttribute key="com.renesas.cdt.core.jtagDevice" value="E2 (RH850)"/>
+    <stringAttribute key="com.renesas.cdt.core.jtagDeviceId" value="com.renesas.hardwaredebug.rh850.e2.e2rh850"/>
+    <listAttribute key="com.renesas.cdt.core.listGDBExe">
+        <listEntry value="v850-elf-gdb"/>
+    </listAttribute>
+    <listAttribute key="com.renesas.cdt.core.listGDBLaunchName"/>
+    <listAttribute key="com.renesas.cdt.core.listGDBPort">
+        <listEntry value="61234"/>
+    </listAttribute>
+    <stringAttribute key="com.renesas.cdt.core.optionInitCommands" value=""/>
+    <intAttribute key="com.renesas.cdt.core.portNumber" value="61234"/>
+    <stringAttribute key="com.renesas.cdt.core.runCommands" value=""/>
+    <stringAttribute key="com.renesas.cdt.core.secondGDBExe" value=""/>
+    <booleanAttribute key="com.renesas.cdt.core.secondGDBSupport" value="false"/>
+    <intAttribute key="com.renesas.cdt.core.secondGdbPortNumber" value="61237"/>
+    <stringAttribute key="com.renesas.cdt.core.serverParam" value="-g E2  -t R7F702300B -uConnectionTimeout= 30 -umFreq= 8.00 -ulpdType= &quot;4&quot; -ulpdFreq= Default -setOptJtagLpd= 1 -setOptJtagJtag= 0 -uHotPlug= 0 -releaseReset= 0 -uInitialStop= 0 -w 1 -usupplyVoltage= 1 -uocdID= FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF -usvrParameter= ||||||| -uneedAuthentication= 0 -uresetOnReload= 1 -ustopPeriEmu= 0 -uMultiDeviceSync= 0 -usupplyVoltageASP= &quot;0&quot; -umaskReset= 0 -umaskHldrq= 0 -umaskStop= 0 -umaskWait= 0 -uverifyOnWritingMemory= 0 -uWorkRamAddress= &quot;0xfde07000&quot; -uDebugCodeSRAM= 0 -uMapMode= &quot;0&quot; -uInitialiseRAM= 1 -uForceReset= 0 -usetDebugContext= 0 -uextflEnable= 0 -uConfigurationSetting= 0 -uSecuritySetting= 0 -uBlockProtection= 0 -uSwitch= 0 -uTraceEnable= PE0 -uTraceClock= PE0|400.0|PE1|400.0|PE2|400.0|PE3|400.0 -uUseSyncTrace= 0"/>
+    <booleanAttribute key="com.renesas.cdt.core.startServer" value="true"/>
+    <stringAttribute key="com.renesas.cdt.core.targetDevice" value="R7F702300B"/>
+    <booleanAttribute key="com.renesas.cdt.core.useRemoteTarget" value="true"/>
+    <booleanAttribute key="com.renesas.cdt.core.verboseMode" value="false"/>
+    <stringAttribute key="com.renesas.cdt.debug.ioview.dsf.registerSelection0" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;&#13;&#10;&lt;selectedRegisterList ioFilePath=&quot;"/>
+    <stringAttribute key="com.renesas.cdt.launch.dsf.ASyncTarget" value="PE0"/>
+    <stringAttribute key="com.renesas.cdt.launch.dsf.IO_MAP" value="${support_area_loc}"/>
+    <stringAttribute key="com.renesas.cdt.launch.dsf.SyncMode" value="async"/>
+    <booleanAttribute key="com.renesas.cdt.launch.dsf.USE_DEFAULT_IO_MAP" value="true"/>
+    <listAttribute key="com.renesas.cdt.launch.dsf.coreSettings">
+        <listEntry value="PE0|enabled"/>
+        <listEntry value="PE1|disabled"/>
+        <listEntry value="PE2|disabled"/>
+        <listEntry value="PE3|disabled"/>
+    </listAttribute>
+    <listAttribute key="com.renesas.cdt.launch.dsf.downloadImages">
+        <listEntry value="|true|true|true|0|true|PE0|INTERNAL_MEMORY||false"/>
+    </listAttribute>
+    <booleanAttribute key="com.renesas.cdt.launch.dsf.downloadImagesUpgradedV30" value="true"/>
+    <listAttribute key="com.renesas.cdt.launch.dsf.externalFlashDestinationAddresses"/>
+    <listAttribute key="com.renesas.cdt.launch.dsf.externalFlashDownloadModules"/>
+    <stringAttribute key="com.renesas.cdt.launch.dsf.launchSeqType" value="com.renesas.cdt.launch.dsf.launchSequence.e2GdbServer"/>
+    <stringAttribute key="com.renesas.cdt.launch.dsf.serverPath" value="${renesas.support.targetLoc:com.renesas.ide.supportfiles.rh850.debug.debugSupportFileTarget}\e2-server-gdb"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.E1RH850TreeDebugToolSettings.resetAfterReload" value="true"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.codeflash_id" value=""/>
+    <intAttribute key="com.renesas.hardwaredebug.e1rh850.connection_type" value="4"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.dataflash_id" value=""/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.e1_pwr" value="true"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.erase_rom" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.lpdBaud" value="Default"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.lpdFreq" value="Default"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.mainFreq" value="8.00"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.mask.hldrq" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.mask.reset" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.mask.stop" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.mask.wait" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.optjtag.set_jtag" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.optjtag.set_lpd" value="true"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.ram_initialise" value="true"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.security_id" value="FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.serial_number" value=""/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.stop_peripheral_emulation" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.supply_voltage" value="1"/>
+    <intAttribute key="com.renesas.hardwaredebug.e1rh850.timer_clock" value="0"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.trace.cores.clock" value=""/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.trace.enable.cores" value=""/>
+    <intAttribute key="com.renesas.hardwaredebug.e1rh850.trace.synctrace.standard" value="0"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.trace.use.synctrace" value="false"/>
+    <intAttribute key="com.renesas.hardwaredebug.e1rh850.traceCompassDisplayMode" value="0"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.use_authentication_dll" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.use_force_reset" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.e1rh850.verify_on_writing_to_memory" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.e1rh850.work_ram_start" value="0xfedfda00"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.E2RH850TreeDebugToolSettings.resetAfterReload" value="true"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.codeflash_id" value=""/>
+    <intAttribute key="com.renesas.hardwaredebug.rh850.e2.connection_type" value="4"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.customer_id" value="0,false,Customer ID,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.dataflash_id" value="0,false,Data Flash ID,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.debug_codesram" value="false"/>
+    <listAttribute key="com.renesas.hardwaredebug.rh850.e2.debug_context">
+        <listEntry value="PE0|0,0,Guest (GPID0)|1,0,Guest (GPID1)|2,0,Guest (GPID2)|3,0,Guest (GPID3)|4,0,Guest (GPID4)|5,0,Guest (GPID5)|6,0,Guest (GPID6)|7,0,Guest (GPID7)|8,0,Host"/>
+        <listEntry value="PE1|0,0,Guest (GPID0)|1,0,Guest (GPID1)|2,0,Guest (GPID2)|3,0,Guest (GPID3)|4,0,Guest (GPID4)|5,0,Guest (GPID5)|6,0,Guest (GPID6)|7,0,Guest (GPID7)|8,0,Host"/>
+        <listEntry value="PE2|0,0,Guest (GPID0)|1,0,Guest (GPID1)|2,0,Guest (GPID2)|3,0,Guest (GPID3)|4,0,Guest (GPID4)|5,0,Guest (GPID5)|6,0,Guest (GPID6)|7,0,Guest (GPID7)|8,0,Host"/>
+        <listEntry value="PE3|0,0,Guest (GPID0)|1,0,Guest (GPID1)|2,0,Guest (GPID2)|3,0,Guest (GPID3)|4,0,Guest (GPID4)|5,0,Guest (GPID5)|6,0,Guest (GPID6)|7,0,Guest (GPID7)|8,0,Host"/>
+    </listAttribute>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.eram_trace_address" value=""/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.eram_trace_enable" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_download" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_download_data_address" value="0xFC000000"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_download_data_area_size" value="0x00800000"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_download_data_area_start" value="0x50000000"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_efcp_data_start" value="0xFEDFFF00"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_efcp_download_start" value="0x01206430"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_efcp_erace_start" value="0x01206420"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_efcp_init_start" value="0x01206400"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_efcp_read_start" value="0x01206440"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_emmc_partition_type" value=""/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_read_data_area_size" value="0x00400000"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_read_data_area_start" value="0xFC400000"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_timeout" value="65535"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.extflash_type" value="QSPI FLASH"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.extraflash_blockprotection" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.extraflash_configuration" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.extraflash_securitySetting" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.extraflash_switch" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.hotplug" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.initialstop" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.jtagFreq" value="Default"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.lpdBaud" value="Default"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.lpdFreq" value="Default"/>
+    <intAttribute key="com.renesas.hardwaredebug.rh850.e2.map_mode" value="0"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.ocd_id" value="FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.optjtag.set_jtag" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.optjtag.set_lpd" value="true"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.productSpecific_id" value="0,false,Serial Programmer ID,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64|1,false,C-TEST ID,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64|2,false,ID0,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64|3,false,ID1,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64|4,false,ID2,FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,64"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.release.the_reset" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.security_id" value="FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.serial_number" value=""/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.set_debug_context" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.skip_debug_context" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.supply_voltage_asp" value="0"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.svr_parameter" value="0,true,SVRCFG0,,8|1,true,SVRCFG1,,8|2,true,SVRCFG2,,8|3,true,SVRCFG3,,8|4,true,SVRCFG4,,8|5,true,SVRCFG5,,8|6,true,SVRCFG6,,8|7,true,SVRCFG7,,8"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.swopbt" value=""/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.swopbt_ICUM" value=""/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.swopbt_rv" value=""/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.trace.cores.clock" value="PE0|400.0|PE1|400.0|PE2|400.0|PE3|400.0"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.trace.enable.cores" value="PE0"/>
+    <intAttribute key="com.renesas.hardwaredebug.rh850.e2.trace.synctrace.standard" value="0"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.trace.use.eramtrace" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.trace.use.synctrace" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.use_multidevice_synchronous_debug" value="false"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.rh850.e2.verify_on_writing_to_memory" value="false"/>
+    <stringAttribute key="com.renesas.hardwaredebug.rh850.e2.work_ram_start" value="0xfde07000"/>
+    <booleanAttribute key="com.renesas.hardwaredebug.timemeasurement" value="true"/>
+    <intAttribute key="org.eclipse.cdt.debug.gdbjtag.core.delay" value="0"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.doHalt" value="false"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.doReset" value="false"/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.imageFileName" value=""/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.imageOffset" value="0"/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.initCommands" value=""/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.loadImage" value="true"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.loadSymbols" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.pcRegister" value=""/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.runCommands" value=""/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.setPcRegister" value="false"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.setResume" value="false"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.setStopAt" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.stopAt" value="main"/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.symbolsFileName" value=""/>
+    <stringAttribute key="org.eclipse.cdt.debug.gdbjtag.core.symbolsOffset" value="0"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.useFileForImage" value="false"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.useFileForSymbols" value="false"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.useProjBinaryForImage" value="true"/>
+    <booleanAttribute key="org.eclipse.cdt.debug.gdbjtag.core.useProjBinaryForSymbols" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.dsf.gdb.DEBUG_NAME" value="v850-elf-gdb"/>
+    <booleanAttribute key="org.eclipse.cdt.dsf.gdb.NON_STOP" value="true"/>
+    <intAttribute key="org.eclipse.cdt.launch.ATTR_BUILD_BEFORE_LAUNCH_ATTR" value="2"/>
+    <stringAttribute key="org.eclipse.cdt.launch.COREFILE_PATH" value=""/>
+    <stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_START_MODE" value="remote"/>
+    <booleanAttribute key="org.eclipse.cdt.launch.DEBUGGER_STOP_AT_MAIN" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.launch.DEBUGGER_STOP_AT_MAIN_SYMBOL" value="main"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROGRAM_NAME" value=""/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="freertos_timeslicing_ep"/>
+    <booleanAttribute key="org.eclipse.cdt.launch.PROJECT_BUILD_CONFIG_AUTO_ATTR" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROJECT_BUILD_CONFIG_ID_ATTR" value=""/>
+    <booleanAttribute key="org.eclipse.debug.core.ATTR_FORCE_SYSTEM_CONSOLE_ENCODING" value="false"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/freertos_timeslicing_ep"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="4"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.ui.favoriteGroups">
+        <listEntry value="org.eclipse.debug.ui.launchGroup.debug"/>
+    </listAttribute>
+    <stringAttribute key="org.eclipse.dsf.launch.MEMORY_BLOCKS" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;&lt;memoryBlockExpressionList context=&quot;reserved-for-future-use&quot;/&gt;"/>
+    <stringAttribute key="process_factory_id" value="org.eclipse.cdt.dsf.gdb.GdbProcessFactory"/>
+</launchConfiguration>

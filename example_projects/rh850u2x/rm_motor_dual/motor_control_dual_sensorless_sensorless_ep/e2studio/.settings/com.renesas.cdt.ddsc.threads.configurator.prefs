@@ -1,0 +1,10 @@
+collapse/module.driver.timer_on_tsg3.2033706925=false
+collapse/module.driver.timer_on_tsg3.230371387=false
+collapse/module.driver.uart_on_rlin3_uart.1038990632=true
+collapse/module.middleware.motor_current_on_motor_hw_enhanced.45901305=false
+collapse/module.middleware.motor_current_on_motor_hw_enhanced.831733587=false
+collapse/module.middleware.motor_sensorless.1765624719=true
+collapse/module.middleware.motor_sensorless.195606468=true
+collapse/module.middleware.motor_speed.1017491224=false
+collapse/module.middleware.motor_speed.1499145561=false
+eclipse.preferences.version=1

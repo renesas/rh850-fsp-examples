@@ -1,0 +1,11 @@
+collapse/module.driver.timer_on_tsg3.1531425102=false
+collapse/module.driver.timer_on_tsg3.415308734=false
+collapse/module.driver.uart_on_rlin3_uart.296669706=false
+collapse/module.middleware.stepper_motor_angle_on_motor_resolver.1357585979=false
+collapse/module.middleware.stepper_motor_angle_on_stepper_motor_sense_resolver.1143786901=false
+collapse/module.middleware.stepper_motor_current_on_stepper_motor_current.1537005403=false
+collapse/module.middleware.stepper_motor_driver.1199987113=false
+collapse/module.middleware.stepper_motor_resolver.113964544=false
+collapse/module.middleware.stepper_motor_speed.1565286104=false
+collapse/module.middleware.stepper_three_phase_output.tsg3.1825170554=false
+eclipse.preferences.version=1

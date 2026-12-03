@@ -1,0 +1,3 @@
+eclipse.preferences.version=1
+options/suppresswarningspaths=rh850/lwip-tcpip,rh850/rh_core
+options/toolchainversion=v2.08.00

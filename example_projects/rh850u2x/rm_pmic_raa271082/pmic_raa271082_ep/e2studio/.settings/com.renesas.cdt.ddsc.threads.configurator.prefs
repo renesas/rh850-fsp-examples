@@ -1,0 +1,7 @@
+collapse/module.driver.external_irq_on_icu.696510915=false
+collapse/module.driver.i2c_on_iic_master.307002048=false
+collapse/module.driver.uart_on_rlin3_uart.1235744648=false
+collapse/module.middleware.rm_pmic.429905076=false
+collapse/module.middleware.rm_pmic_device.965533551=false
+collapse/module.middleware.rm_pmic_transport_on_i2c.1970379660=false
+eclipse.preferences.version=1
